@@ -1,1 +1,1 @@
-[Проекты финтех-школы, осень 2017]
+[Проекты финтех-школы, осень 2017](https://github.com/Odomontois/scala-school/wiki/%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D1%8B-%D1%84%D0%B8%D0%BD%D1%82%D0%B5%D1%85-%D1%88%D0%BA%D0%BE%D0%BB%D1%8B,-%D0%9E%D1%81%D0%B5%D0%BD%D1%8C-2017)
