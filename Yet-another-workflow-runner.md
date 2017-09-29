@@ -1,1 +1,11 @@
-Run, schedule and monitor workflows on Amazon EC2 Cloud
+# Run, schedule and monitor workflows on Amazon EC2 Cloud
+
+## What
+Есть сложные расчетные проблемы. Есть облака с вычислительными ресурсами. Есть пользователи, которые хотят много сделать большой расчет как можно быстрее, но у них нет собственных ресурсов и сил ресурсы обслуживать.
+
+## So what
+Используем [Common Workflow Language](http://www.commonwl.org/) в качестве языка описания. Docker как контейнер для приложений. Amazon EC2 как облачную платформу и Amazon S3 как хранилище данных.
+
+## Tech
+* Akka
+* Scala.js (если успеем) для графического составления пайплайна 
