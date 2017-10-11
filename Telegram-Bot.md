@@ -1,0 +1,2 @@
+Если это задание актуально, то я бы за него взялся.
+[Текст задания](https://github.com/dkrasilov/scala-school/blob/master/src/main/resources/brief/%D0%A2%D0%B5%D0%BB%D0%B5%D0%B3%D1%80%D0%B0%D0%BC%20%D0%B1%D0%BE%D1%82.docx)
