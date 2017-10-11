@@ -24,8 +24,8 @@ o	/help и /h -  справочник доступных функций
 ## Документация и полезная информация
 •	[Адрес сервера АПИ Тинькофф](https://www.tinkoff.ru/api/v1/)
 •	[Курсы валют](https://www.tinkoff.ru/api/v1/currency_rates)
-•	[Авторизация]   (https://www.tinkoff.ru/api/v1/sign_up)
-•	[Подтверждение действия] (https://www.tinkoff.ru/api/v1/confirm) 
-•	[Текущие счета] (https://www.tinkoff.ru/api/v1/accounts_flat/)
-•	[FAQ по разработке бота] (https://tlgrm.ru/docs)
-•	[АПИ ботов] (https://tlgrm.ru/docs/bots/api)
+•	[Авторизация](https://www.tinkoff.ru/api/v1/sign_up)
+•	[Подтверждение действия](https://www.tinkoff.ru/api/v1/confirm) 
+•	[Текущие счета](https://www.tinkoff.ru/api/v1/accounts_flat/)
+•	[FAQ по разработке бота](https://tlgrm.ru/docs)
+•	[АПИ ботов](https://tlgrm.ru/docs/bots/api)
