@@ -1,5 +1,5 @@
-_Если это задание актуально, то я бы за него взялся_. 
-Текст задания скопировал [отсюда](https://github.com/dkrasilov/scala-school/tree/master/src/main/resources/brief)
+_Если это задание актуально, то я бы за него взялся. 
+Текст задания скопировал [отсюда](https://github.com/dkrasilov/scala-school/tree/master/src/main/resources/brief)_
 
 # Финансовый телеграмм бот
 ## Описание
