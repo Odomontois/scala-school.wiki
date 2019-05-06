@@ -1,8 +1,8 @@
 # Проект IronWorkMan.
 ## Tелеграмм бот по учету рабочего времени по принципу moneymaking.
-[Репозиторий бота и бэкенда](https://github.com/vadopolski/SpringBootScala)
+[Репозиторий бота и бэкенда(Scala, Spring)](https://github.com/vadopolski/SpringBootScala)
 
-[Репозиторий фронтально части (Scala JS)](https://github.com/vadopolski/iron-workman)
+[Репозиторий фронтально части (ScalaJS)](https://github.com/vadopolski/iron-workman)
 
 ![shutterstock_727269076](https://user-images.githubusercontent.com/19272657/52772805-7cbd3a80-304a-11e9-8d27-9e7211810c2b.jpg)
 
